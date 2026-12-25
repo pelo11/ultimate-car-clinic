@@ -2,6 +2,8 @@
 <html lang="en-ZA">
 <head>
 <meta charset="utf-8">
+<!-- Only our own scripts may run. Google Maps is the one outside frame allowed. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ultimate Car Clinic | Mechanic in Protea Glen, Soweto · 4.9★ from 58 reviews</title>
 <meta name="description" content="Car services, repairs and diagnostics in Protea Glen, Soweto. Fair prices and honest advice, 4.9★ from 58 Google reviews. Call or WhatsApp 063 002 2000.">
@@ -89,7 +91,7 @@
     <aside class="callback" aria-labelledby="q-h">
       <h2 id="q-h">Book or get a quote on WhatsApp</h2>
       <p>Fill in 3 things. WhatsApp opens with your message ready. Add your car's make, model and year.</p>
-      <form id="quote" novalidate>
+      <form method="dialog" id="quote" novalidate>
         <label for="q-job">What does your car need?</label>
         <select id="q-job" name="job" required></select>
         <label for="q-area">Your area</label>
